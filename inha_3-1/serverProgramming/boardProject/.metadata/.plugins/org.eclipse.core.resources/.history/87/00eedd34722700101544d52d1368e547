@@ -1,0 +1,38 @@
+package boardProject;
+
+import jakarta.servlet.ServletException;
+import jakarta.servlet.annotation.MultipartConfig;
+import jakarta.servlet.annotation.WebServlet;
+import jakarta.servlet.http.HttpServlet;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+import java.io.IOException;
+
+import dao.BoardDAO;
+
+@MultipartConfig // ⭐ 중요: multipart/form-data 파싱을 위해 반드시 필요!
+@WebServlet("/updateBoard")
+public class updateBoardController extends HttpServlet {
+	private static final long serialVersionUID = 1L;
+
+	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+		request.setCharacterEncoding("UTF-8"); // 한글 깨짐 방지
+
+		// multipart/form-data에서도 이제 getParameter 사용 가능
+		String title = request.getParameter("title");
+		String content = request.getParameter("content");
+		String postIdParam = request.getParameter("postId");
+
+		// 디버깅 확인
+		System.out.println("title: " + title);
+		System.out.println("content: " + content);
+		System.out.println("postId: " + postIdParam);
+
+		int postId = Integer.parseInt(postIdParam);
+
+		BoardDAO boardDAO = new BoardDAO();
+		boardDAO.updatePost(postId, title, content);
+
+		response.sendRedirect("board");
+	}
+}

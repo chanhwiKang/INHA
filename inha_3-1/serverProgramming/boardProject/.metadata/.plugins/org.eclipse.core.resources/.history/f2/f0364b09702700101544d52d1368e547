@@ -1,0 +1,39 @@
+package boardProject;
+
+import jakarta.servlet.ServletException;
+import jakarta.servlet.annotation.MultipartConfig;
+import jakarta.servlet.annotation.WebServlet;
+import jakarta.servlet.http.HttpServlet;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+import java.io.IOException;
+
+import dao.BoardDAO;
+
+/**
+ * Servlet implementation class updateBoardController
+ */
+
+@MultipartConfig
+@WebServlet("/updateBoard")
+public class updateBoardController extends HttpServlet {
+	private static final long serialVersionUID = 1L;
+
+	/**
+	 * @see HttpServlet#doPost(HttpServletRequest request, HttpServletResponse response)
+	 */
+	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+		String title = request.getParameter("title");
+        String content = request.getParameter("content");
+		
+		BoardDAO boardDAO = new BoardDAO();
+		
+		String postIdParam = request.getParameter("postId");
+
+		int postId = Integer.parseInt(postIdParam);
+		
+		boardDAO.updatePost(postId, title, content);
+		request.getRequestDispatcher("board").forward(request, response);
+	}
+
+}

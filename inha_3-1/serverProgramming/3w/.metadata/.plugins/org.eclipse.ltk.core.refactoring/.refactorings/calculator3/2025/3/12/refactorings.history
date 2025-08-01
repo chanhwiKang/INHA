@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;calculator.CalAssemble.java&apos; to &apos;CalAssembler.java&apos;&#x0A;- Original project: &apos;calculator3&apos;&#x0A;- Original element: &apos;calculator.CalAssemble.java&apos;&#x0A;- Renamed element: &apos;calculator.CalAssembler.java&apos;" description="Rename compilation unit &apos;CalAssemble.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src&lt;calculator{CalAssemble.java" name="CalAssembler.java" references="false" stamp="1742538780168" version="1.0"/>
+</session>

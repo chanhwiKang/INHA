@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "452553584744",
+    "firebase_url": "https://androidfirebase1-6fc87-default-rtdb.firebaseio.com",
+    "project_id": "androidfirebase1-6fc87",
+    "storage_bucket": "androidfirebase1-6fc87.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:452553584744:android:21a41bafefc8552c12cbdd",
+        "android_client_info": {
+          "package_name": "com.inhatc.android_firebase1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvIqUywyuhCdwRlEjMkTDpbAMJggIpWuA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:452553584744:android:d4aa48f0528bd25912cbdd",
+        "android_client_info": {
+          "package_name": "com.inhatc.android_firebase2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvIqUywyuhCdwRlEjMkTDpbAMJggIpWuA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

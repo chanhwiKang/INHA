@@ -1,0 +1,9 @@
+package calculator;
+
+public class MyCalculator {
+	public void calAdd(int a, int b) {
+		ICalculator calculator = new CalAdd();
+		int value = calculator.doOperation(a, b);
+		System.out.println("result : " + value);
+	}
+}

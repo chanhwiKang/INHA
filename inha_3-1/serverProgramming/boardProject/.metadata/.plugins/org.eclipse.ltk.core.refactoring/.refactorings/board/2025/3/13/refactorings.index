@@ -1,0 +1,18 @@
+1742710245140	Move 'index.jsp' to 'webapp'
+1742711594052	Rename resource 'view'
+1742727973945	Rename resource 'main.jsp'
+1742728019209	Copy file
+1742732672079	Copy file
+1742732687530	Copy file
+1742734021419	Delete element
+1742749151955	Delete element
+1742751523610	Move 'index.jsp' to 'views'
+1742751641149	Move 'index.jsp' to 'WEB-INF'
+1742752601370	Move 'index.jsp' to 'webapp'
+1742777775420	Copy compilation unit
+1742778043757	Copy compilation unit
+1742805890133	Copy file
+1742830654134	Delete element
+1742830889566	Rename type 'WritePost'
+1742877194488	Copy compilation unit
+1742898743997	Rename type 'DeleteBoard'

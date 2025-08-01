@@ -1,0 +1,11 @@
+package calculator;
+
+public class CalAssembler {
+	MyCalculator calculator;
+	CalAdd calAdd;
+	
+	public CalAssembler() {
+		calculator = new MyCalculator();
+		calAdd = new CalAdd();
+	}
+}
