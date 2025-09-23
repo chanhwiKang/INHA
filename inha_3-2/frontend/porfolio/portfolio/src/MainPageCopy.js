@@ -29,9 +29,9 @@ function MainPage() {
   const [animationPhase, setAnimationPhase] = useState("intro");
 
   return (
-    <div className=" flex flex-col justify-center items-center overflow-x-hidden">
+    <div className=" flex flex-col justify-center items-center ">
       <div
-        className="bg-cover bg-center h-screen w-screen flex flex-row justify-center items-center overflow-hidden b"
+        className="bg-cover bg-center h-screen w-full flex flex-row justify-center items-center overflow-hidden"
         style={{ backgroundImage: `url(${bg})` }}
         // style={{ backgroundColor: "#f5f5f7" }}
       >
@@ -135,7 +135,7 @@ function MainPage() {
 
       {/* 2page */}
       <div
-        className="h-[80vh] w-screen bg-cover bg-center "
+        className="h-[80vh] w-full bg-cover bg-center "
         style={{ backgroundImage: `url(${blackWallpaper})` }}
       >
         <div className="w-full h-full flex justify-evenly items-center">
@@ -170,21 +170,31 @@ function MainPage() {
       </div>
 
       {/* 3page */}
-      <div>
-        <div className="w-screen flex flex-col items-center justify-center">
-          프로젝트들을 확인해 보세요.
+      <div className="w-full h-screen flex flex-col">
+        <div className="flex h-[6vh] flex-row items-center rounded-t-xl bg-macNotesTopLight border-b-gray-400 border-b">
+          <div className="absolute left-3 flex flex-row justify-start gap-3 ml-3">
+            <div className="rounded-full bg-macRed h-[1vw] w-[1vw]" />
+            <div className="rounded-full bg-macYellow h-[1vw] w-[1vw]" />
+            <div className="rounded-full bg-macGreen h-[1vw] w-[1vw]" />
+          </div>
+          <div className="text-5xl w-full flex justify-center ">
+            <div className="w-fit flex justify-center font-extrabold gradient-text">
+              프로젝트들을 확인해 보세요.
+            </div>
+          </div>
         </div>
-        <div className="flex flex-row">
-          <div>프로젝트 타이틀 리스트</div>
-          <div>프로젝트 구체적 내용</div>
+        <div className="flex flex-row ">
+          <div className="w-1/5 flex flex-col border-r-gray-400 border-r bg-macNotesSideLight">
+            <ProjectTitle title="지피티쳐" subTitle="이히히 열심히 했어요!" />
+            <ProjectTitle title="지피티쳐" subTitle="이히히 열심히 했어요!" />
+            <ProjectTitle title="지피티쳐" subTitle="이히히 열심히 했어요!" />
+            <ProjectTitle title="지피티쳐" subTitle="이히히 열심히 했어요!" />
+            <ProjectTitle title="지피티쳐" subTitle="이히히 열심히 했어요!" />
+          </div>
+          <div className="w-4/5 bg-macNotesMainLight">프로젝트 구체적 내용</div>
         </div>
       </div>
-      <div>연락 기다리고 있어요.</div>
-      <ProjectTitle
-        image={bg}
-        title="지피티쳐"
-        subTitle="이히히 열심히 했어요!"
-      />
+      {/* <div>연락 기다리고 있어요.</div> */}
     </div>
   );
 }

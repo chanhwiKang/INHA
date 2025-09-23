@@ -29,9 +29,9 @@ function MainPage() {
   const [animationPhase, setAnimationPhase] = useState("intro");
 
   return (
-    <div className=" flex flex-col justify-center items-center overflow-x-hidden">
+    <div className=" flex flex-col justify-center items-center ">
       <div
-        className="bg-cover bg-center h-screen w-screen flex flex-row justify-center items-center overflow-hidden b"
+        className="bg-cover bg-center h-screen w-screen flex flex-row justify-center items-center overflow-hidden"
         style={{ backgroundImage: `url(${bg})` }}
         // style={{ backgroundColor: "#f5f5f7" }}
       >
@@ -134,7 +134,7 @@ function MainPage() {
       </div>
 
       {/* 2page */}
-      <div
+      {/* <div
         className="h-[80vh] w-screen bg-cover bg-center "
         style={{ backgroundImage: `url(${blackWallpaper})` }}
       >
@@ -167,14 +167,32 @@ function MainPage() {
             />
           </div>
         </div>
+      </div> */}
+
+      {/* 3page */}
+      <div className="w-screen flex flex-col">
+        <div className="flex h-[6vh] flex-row items-center justify-between bg-black/65">
+          <div className="flex flex-row justify-start gap-2 ml-7">
+            <div className="rounded-full bg-macRed h-[2vh] w-[2vh]" />
+            <div className="rounded-full bg-macYellow h-[2vh] w-[2vh]" />
+            <div className="rounded-full bg-macGreen h-[2vh] w-[2vh]" />
+          </div>
+          <div className="text-5xl w-fit font-extrabold gradient-text">
+            프로젝트들을 확인해 보세요.
+          </div>
+          <div></div>
+        </div>
+        <div className="flex flex-row">
+          <div>프로젝트 타이틀 리스트</div>
+          <div>프로젝트 구체적 내용</div>
+        </div>
       </div>
+      <div>연락 기다리고 있어요.</div>
       <ProjectTitle
         image={bg}
         title="지피티쳐"
         subTitle="이히히 열심히 했어요!"
       />
-      <div>아래의 프로젝트들을 해봤어요.</div>
-      <div>연락 기다리고 있어요.</div>
     </div>
   );
 }
